@@ -9,12 +9,12 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+It works through 7 segments that light up one by one (if you want) the numbering of the numerology panel, through switches.
 
 ## How to test
 
-Explain how to use your project
+The chip is turned on and tested through the 8 switches on the left side of the input.
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+BCD, resistors, switches for the input, a 7-input logic input, numerology panel, etc.
